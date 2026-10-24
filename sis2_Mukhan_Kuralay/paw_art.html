@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIS-2 Week 6 - CSS Art (Shelter)</title>
+    <style>
+        :root {
+            --primary: #d97706;
+            --primary-shade: #92400e;
+            --primary-tint: #fef3c7;
+
+            --accent: #0d9488;
+            --accent-shade: #115e59;
+            --accent-tint: #ccfbf1;
+
+            --bg-page: #f5f5f4;
+            --card-bg: #ffffff;
+            --card-border: #e7e5e4;
+            --stage-bg: #f5f5f4;
+            --text-dark: #292524;
+            --text-muted: #57534e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 16px;
+            position: relative;
+        }
+
+        
+        .card {
+            background-color: var(--card-bg);
+            border: 2px solid var(--card-border);
+            border-radius: 20px;
+            padding: 32px 28px;
+            max-width: 460px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        
+        header {
+            text-align: center;
+        }
+
+        header .tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-shade);
+            background-color: var(--accent-tint);
+            padding: 4px 12px;
+            border-radius: 16px;
+            margin-bottom: 8px;
+            border: 1px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 1.4rem;
+            color: var(--text-dark);
+            font-weight: 800;
+        }
+
+        header .student-info {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .art-stage {
+            background-color: var(--stage-bg);
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            width: 100%;
+            height: 220px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        
+        .paw-art {
+            position: relative;
+            width: 150px;
+            height: 140px;
+            cursor: pointer;
+            opacity: 1;
+            transition: opacity 0.25s ease;
+        }
+
+        
+        .paw-art:hover {
+            opacity: 0.65;
+        }
+
+        
+        .main-pad {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 86px;
+            height: 72px;
+            background-color: var(--primary);
+            border-radius: 50% 50% 42% 42% / 60% 60% 40% 40%;
+        }
+
+        
+        .toe-pad {
+            position: absolute;
+            background-color: var(--accent);
+            border-radius: 50%;
+        }
+
+        
+        .toe-left-outer {
+            width: 26px;
+            height: 38px;
+            top: 28px;
+            left: 12px;
+            transform: rotate(-30deg);
+        }
+
+        */
+        .toe-left-inner {
+            width: 28px;
+            height: 42px;
+            top: 6px;
+            left: 45px;
+            transform: rotate(-10deg);
+        }
+
+        
+        .toe-right-inner {
+            width: 28px;
+            height: 42px;
+            top: 6px;
+            right: 45px;
+            transform: rotate(10deg);
+        }
+
+        
+        .toe-right-outer {
+            width: 26px;
+            height: 38px;
+            top: 28px;
+            right: 12px;
+            transform: rotate(30deg);
+        }
+
+        .palette-section {
+            width: 100%;
+        }
+
+        .palette-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        
+        .swatches-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+            width: 100%;
+        }
+
+        .swatch {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .swatch-color {
+            width: 100%;
+            height: 28px;
+            border-radius: 6px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .swatch-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            text-align: center;
+        }
+
+        
+        .bg-primary { background-color: var(--primary); }
+        .bg-primary-shade { background-color: var(--primary-shade); }
+        .bg-accent { background-color: var(--accent); }
+        .bg-accent-tint { background-color: var(--accent-tint); }
+
+        
+        .caption {
+            background-color: var(--primary-tint);
+        
+            padding: 12px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            line-height: 1.45;
+            color: var(--primary-shade);
+            text-align: left;
+        }
+
+        .caption strong {
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        
+        .watermark {
+            position: fixed;
+            bottom: 14px;
+            right: 18px;
+            font-size: 0.75rem;
+            color: var(--text-dark);
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            padding: 6px 14px;
+            border-radius: 16px;
+            font-weight: 700;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        
+        
+        <header>
+            <span class="tag">Niche: Animal Shelter</span>
+            <h1>Symmetrical Paw Art</h1>
+            <div class="student-info">Kuralay Mukhan</div>
+        </header>
+
+        
+        <div class="art-stage">
+            
+            <div class="paw-art" title="Hover for soft opacity shift">
+                <div class="toe-pad toe-left-outer"></div>
+                <div class="toe-pad toe-left-inner"></div>
+                <div class="toe-pad toe-right-inner"></div>
+                <div class="toe-pad toe-right-outer"></div>
+                <div class="main-pad"></div>
+            </div>
+        </div>
+
+        <div class="caption">
+            This symmetrical paw print represents our animal shelter niche. It symbolizes care and shelter for rescued animals, constructed using exactly 5 solid CSS-shaped elements (1 main pad + 4 toe pads) derived strictly from our seed palette variables.
+        </div>
+
+    </div>
+
+    
+    <div class="watermark">
+        Mukhan Kuralay | 080327650454 | niche-3
+    </div>
+
+</body>
+</html>
