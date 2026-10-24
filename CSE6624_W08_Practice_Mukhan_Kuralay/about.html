@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSE6624 Student Landing - About</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>CSE6624 Student Landing</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="wrap" style="padding: 2rem;">
+    <h2>About Our Event</h2>
+    <p>Welcome to the CSE6624 student workshop landing page. Fill out the form below to get in touch with the organizers!</p>
+
+    <!-- Form requirement -->
+    <form style="margin-top: 1.5rem; display: flex; flex-direction: column; max-width: 400px; gap: 1rem;">
+      <label>
+        Your Name:
+        <input type="text" name="name" style="width: 100%; padding: 0.5rem; margin-top: 0.25rem;" required>
+      </label>
+      <label>
+        Your Message:
+        <textarea name="message" rows="4" style="width: 100%; padding: 0.5rem; margin-top: 0.25rem;" required></textarea>
+      </label>
+      <button type="submit" style="padding: 0.5rem 1rem; background: #2c5282; color: white; border: none; cursor: pointer;">Send Message</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div>Contact: fair@campus.edu</div>
+    <div>© 2026</div>
+  </footer>
+</body>
+</html>
