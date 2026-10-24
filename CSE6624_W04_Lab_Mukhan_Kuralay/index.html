@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>week04 lab</title>
+</head>
+<body>
+  <h1>Workshop Registration</h1>
+<table border="1">
+ <thead>
+ <tr><th scope="col">Day</th><th scope="col">Time</th><th scope="col">Room</th></tr>
+ </thead>
+ <tbody>
+ <tr><td>Saturday</td><td>15:25</td><td>GUK714</td></tr>
+ <tr><td>Saturday</td><td>16:30</td><td>GUK714</td></tr>
+ <tr><td>Saturday</td><td>17:30</td><td>GUK714</td></tr>
+ <tr><td>Saturday</td><td>18:30</td><td>GUK714</td></tr>
+ </tbody>
+</table>
+<h2>Contact</h2>
+<form method="get" action="">
+ <p>
+ <label for="name">Name</label><br />
+ <input id="name" name="name" type="text" required />
+ </p>
+ <p>
+ <label for="email">Email</label><br />
+ <input id="email" name="email" type="email" required />
+ </p>
+ <p>
+ <label for="msg">Message</label><br />
+ <textarea id="msg" name="msg" rows="4" cols="40"></textarea>
+ </p>
+
+<fieldset>
+ <legend>Year of study</legend>
+ <label><input type="radio" name="year" value="1" required /> 1</label>
+ <label><input type="radio" name="year" value="2" /> 2</label>
+ <label><input type="radio" name="year" value="3" /> 3</label>
+</fieldset>
+<p>
+ <label for="track">Track</label>
+ <select id="track" name="track">
+ <option value="html">HTML</option>
+ <option value="css">CSS</option>
+ <option value="js">JavaScript</option>
+ </select>
+</p>
+<p>
+ <label><input type="checkbox" name="agree" required /> I agree to the club rules</label>
+</p>
+
+
+
+ <button type="submit">Send</button>
+</form>
+</body>
+</html>
