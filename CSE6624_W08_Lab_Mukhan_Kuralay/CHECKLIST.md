@@ -1,0 +1,11 @@
+# Attestation 1 self-checklist
+- [ yes] 2–3 HTML pages with working nav
+- [ yes] Semantic landmarks
+- [yes ] External CSS
+- [yes ] Flex and/or Grid
+- [ yes] Media query
+- [ yes] Form or table
+- [yes ] Image alt texts
+- [ yes] README with name/group/how to open
+- [ no] No React/Node
+- [ yes] I can explain my CSS layout choice
